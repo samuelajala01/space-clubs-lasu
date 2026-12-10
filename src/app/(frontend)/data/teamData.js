@@ -127,7 +127,7 @@ export const currentTeam = [
     image: "/images/team/AdegbolaJohn.jpeg",
     bio: "An Aerospace Engineering student, creative designer, and community builder passionate about aerospace, technology, and impactful storytelling through design and media.",
     social: {
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/adegbola-johnbeulah-250b58180/",
       twitter: "https://twitter.com/0xMerniac2",
       email: "adegbolajohn1@gmail.com",
     },
