@@ -15,6 +15,7 @@ const JoinPage = () => {
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [socialMediaError, setSocialMediaError] = useState("");
 
+  // This opens the form to still accept application
   const isAcceptingApplications = true;
 
   const scrollToMailList = () => {
@@ -378,7 +379,7 @@ const JoinPage = () => {
               <input
                 name="twitter"
                 type="url"
-                placeholder="https://twitter.com/your-profile"
+                placeholder="https://x.com/your-profile"
                 className="w-full text-[#0a1553] bg-white backdrop-blur-md border border-[#081f54] rounded-lg px-4 py-2  focus:outline-none focus:border-[#f65d2a]"
               />
             </div>
