@@ -106,7 +106,7 @@ const JoinPage = () => {
       <h1 className="text-5xl md:text-[4vw] mb-8">
         Applications Currently Closed
       </h1>
-      <p className="text-gray-200 text-lg mb-8 leading-relaxed max-w-2xl">
+      <p className="text-black-200 text-lg mb-8 leading-relaxed max-w-2xl">
         Application Window is closed and will reopen next academic session.
         Follow us on social media or join our newsletter to be notified when
         applications are open!
@@ -119,7 +119,7 @@ const JoinPage = () => {
         </Link>
         <button
           onClick={scrollToMailList}
-          className="bg-white/10 backdrop-blur-md  px-8 py-3 rounded-full font-semibold hover:bg-white/20 transition-colors duration-300"
+          className="bg-[#dcfefc]/90 backdrop-blur-md  px-8 py-3 rounded-full font-semibold hover:bg-white/20 transition-colors duration-300"
         >
           Join Newsletter
         </button>
