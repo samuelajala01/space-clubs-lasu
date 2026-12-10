@@ -15,7 +15,8 @@ const JoinPage = () => {
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [socialMediaError, setSocialMediaError] = useState("");
 
-  const isAcceptingApplications = true;
+  // This opens the form to still accept application
+  const isAcceptingApplications = false;
 
   const scrollToMailList = () => {
     mailListRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -105,7 +106,7 @@ const JoinPage = () => {
       <h1 className="text-5xl md:text-[4vw] mb-8">
         Applications Currently Closed
       </h1>
-      <p className="text-gray-200 text-lg mb-8 leading-relaxed max-w-2xl">
+      <p className="text-black-200 text-lg mb-8 leading-relaxed max-w-2xl">
         Application Window is closed and will reopen next academic session.
         Follow us on social media or join our newsletter to be notified when
         applications are open!
@@ -118,7 +119,7 @@ const JoinPage = () => {
         </Link>
         <button
           onClick={scrollToMailList}
-          className="bg-white/10 backdrop-blur-md  px-8 py-3 rounded-full font-semibold hover:bg-white/20 transition-colors duration-300"
+          className="bg-[#dcfefc]/90 backdrop-blur-md  px-8 py-3 rounded-full font-semibold hover:bg-white/20 transition-colors duration-300"
         >
           Join Newsletter
         </button>
@@ -378,7 +379,7 @@ const JoinPage = () => {
               <input
                 name="twitter"
                 type="url"
-                placeholder="https://twitter.com/your-profile"
+                placeholder="https://x.com/your-profile"
                 className="w-full text-[#0a1553] bg-white backdrop-blur-md border border-[#081f54] rounded-lg px-4 py-2  focus:outline-none focus:border-[#f65d2a]"
               />
             </div>
