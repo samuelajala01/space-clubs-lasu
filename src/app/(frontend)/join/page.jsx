@@ -16,7 +16,7 @@ const JoinPage = () => {
   const [socialMediaError, setSocialMediaError] = useState("");
 
   // This opens the form to still accept application
-  const isAcceptingApplications = true;
+  const isAcceptingApplications = false;
 
   const scrollToMailList = () => {
     mailListRef.current?.scrollIntoView({ behavior: "smooth" });
